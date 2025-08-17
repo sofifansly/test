@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        p {
+            line-height: 1.6;
+            color: #666;
+        }
+        .button {
+            display: inline-block;
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Page de Test</h1>
+        <p>Ceci est une page HTML classique pour vos tests.</p>
+        <p>Vous pouvez modifier ce contenu selon vos besoins.</p>
+        <a href="#" class="button">Bouton de test</a>
+    </div>
+
+    <script>
+        console.log('Page chargée avec succès !');
+        
+        document.querySelector('.button').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('Bouton cliqué !');
+        });
+    </script>
+</body>
+</html>
